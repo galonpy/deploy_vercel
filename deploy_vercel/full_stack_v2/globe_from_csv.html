@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Professor Globe — CSV Powered</title>
+
+  <!--
+  ----------------------------------------------------------------------
+  HOW TO RUN THIS FILE (TINY LOCAL SERVER)
+  ----------------------------------------------------------------------
+  1. Place these two files in the same folder:
+        - globe_from_csv.html
+        - dummy_citations_with_coords.csv
+
+  2. Open a terminal in that directory.
+
+  3. Run a tiny local server:
+        python3 -m http.server 8000
+
+  4. Open this URL in your browser:
+        http://localhost:8000/globe_from_csv.html
+
+  5. The HTML will automatically load the CSV using fetch()
+     and generate the interactive WebGL globe with markers.
+
+  ----------------------------------------------------------------------
+  IMPORTANT:
+  Browsers do NOT allow JavaScript to read local files with file://
+  The tiny server solves this cleanly.
+  ----------------------------------------------------------------------
+  -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    html, body {
+      height: 100%; margin: 0; background: #0b1020;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: #fff; overflow: hidden;
+    }
+    #header { position: fixed; top: 10px; width: 100%; text-align: center; z-index: 10; }
+    #header h1 { margin: 0; font-size: 22px; color: #f0f0f0; letter-spacing: 0.5px; }
+    #buttons { margin-top: 8px; }
+    button {
+      margin: 0 4px; padding: 6px 14px; font-size: 13px;
+      background: rgba(255,255,255,0.08); color: #fff;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px; cursor: pointer;
+    }
+    button:hover { background: rgba(255,255,255,0.15); }
+    button.active { background: #219ebc; border-color: #219ebc; }
+    #globeViz { position: fixed; inset: 0; top: 60px; }
+    #tooltip {
+      position: fixed; pointer-events: none;
+      background: rgba(25, 30, 60, 0.9); color: #fff;
+      padding: 8px 12px; border-radius: 8px;
+      font-size: 13px; max-width: 260px; white-space: pre-line;
+      border: 1px solid rgba(255,255,255,0.15);
+      opacity: 0; transition: opacity 0.2s;
+    }
+    .quote { font-style: italic; color: #9acfff; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div id="header">
+    <h1>Welcome Professor X</h1>
+    <div id="buttons">
+      <button id="btnNew">New Citations</button>
+      <button id="btnAll" class="active">All Citations</button>
+      <button id="btnTopics">View Topics</button>
+    </div>
+  </div>
+
+  <div id="globeViz"></div>
+  <div id="tooltip"></div>
+
+  <script src="https://unpkg.com/globe.gl"></script>
+
+  <script>
+    let mode = "citations";
+    let clickedOnce = false;
+
+    async function loadCSV() {
+      const response = await fetch("dummy_citations_with_coords.csv");
+      const text = await response.text();
+      const rows = text.trim().split("\n");
+      const headers = rows[0].split(",");
+
+      return rows.slice(1).map(row => {
+        const values = row.split(",");
+        let obj = {};
+        headers.forEach((h, i) => obj[h.trim()] = values[i]);
+        return obj;
+      });
+    }
+
+    loadCSV().then(data => {
+      const universities = data.map(d => ({
+        name: d["University name"],
+        lat: parseFloat(d.lat),
+        lng: parseFloat(d.lng),
+        info: `${d["paper title"]}\n${d.emails}`,
+        topic: d["Country"],
+        quote: `"${d["paper title"]}”`
+      }));
+
+      const globe = Globe()
+        .globeImageUrl("https://unpkg.com/three-globe/example/img/earth-dark.jpg")
+        .bumpImageUrl("https://unpkg.com/three-globe/example/img/earth-topology.png")
+        .backgroundColor("#0b1020")
+        .pointsData(universities)
+        .pointLat(d => d.lat)
+        .pointLng(d => d.lng)
+        .pointAltitude(0.01)
+        .pointRadius(0.12)
+        .pointColor(() => "#ffd166")
+        .labelsData(universities)
+        .labelLat(d => d.lat)
+        .labelLng(d => d.lng)
+        .labelText(d => d.name)
+        .labelSize(1.2)
+        .labelDotRadius(0.4)
+        (document.getElementById("globeViz"));
+
+      globe.controls().autoRotate = true;
+      globe.controls().autoRotateSpeed = 0.6;
+
+      const tooltip = document.getElementById("tooltip");
+
+      document.addEventListener("mousemove", ev => {
+        tooltip.style.left = (ev.clientX + 12) + "px";
+        tooltip.style.top = (ev.clientY + 12) + "px";
+      });
+
+      function showTooltip(d) {
+        if (!d) {
+          tooltip.style.opacity = 0;
+          if (!clickedOnce) globe.controls().autoRotate = true;
+          return;
+        }
+        globe.controls().autoRotate = false;
+
+        if (mode === "topics") {
+          tooltip.innerHTML = `<b>${d.name}</b>\nTopic: ${d.topic}`;
+        } else {
+          tooltip.innerHTML =
+            `<b>${d.name}</b>\n${d.info}\n<span class="quote">${d.quote}</span>`;
+        }
+
+        tooltip.style.opacity = 1;
+      }
+
+      globe.onPointHover(showTooltip);
+      globe.onLabelHover(showTooltip);
+
+      globe.onLabelClick(d => {
+        clickedOnce = true;
+        globe.controls().autoRotate = false;
+        globe.pointOfView({ lat: d.lat, lng: d.lng, altitude: 1.4 }, 1000);
+      });
+
+      const buttons = {
+        New: document.getElementById("btnNew"),
+        All: document.getElementById("btnAll"),
+        Topics: document.getElementById("btnTopics"),
+      };
+
+      Object.values(buttons).forEach(btn => {
+        btn.addEventListener("click", () => {
+          Object.values(buttons).forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+
+          mode =
+            btn.id === "btnTopics" ? "topics" :
+            btn.id === "btnAll" ? "citations" :
+            "citations";
+
+          tooltip.style.opacity = 0;
+        });
+      });
+    });
+  </script>
+</body>
+</html>

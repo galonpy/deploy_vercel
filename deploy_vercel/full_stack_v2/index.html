@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Citation Globe — Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+  body {
+    margin: 0;
+    background: #0b1020;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .container {
+    background: rgba(255,255,255,0.06);
+    padding: 32px;
+    border-radius: 12px;
+    width: 360px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+    text-align: center;
+    backdrop-filter: blur(4px);
+  }
+
+  h1 {
+    margin-bottom: 24px;
+    font-size: 24px;
+    font-weight: 600;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.12);
+    color: white;
+    font-size: 15px;
+    outline: none;
+  }
+
+  input::placeholder {
+    color: #cfd4e0;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 4px;
+    border-radius: 8px;
+    background: #219ebc;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+
+  button:hover {
+    background: #1a7d95;
+  }
+
+  .skip {
+    margin-top: 12px;
+    color: #9bb6c9;
+    cursor: pointer;
+    font-size: 13px;
+    text-decoration: underline;
+  }
+  .skip:hover {
+    color: #cde6f5;
+  }
+
+  .small-note {
+    margin-top: 18px;
+    font-size: 12px;
+    opacity: 0.7;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+  <h1>Welcome to the Citation Globe</h1>
+
+  <input id="firstName" placeholder="First Name (optional)">
+  <input id="lastName" placeholder="Last Name (optional)">
+  <input id="profileUrl" placeholder="Profile URL (optional)">
+
+  <button onclick="launch()">Enter Globe</button>
+
+  <div class="skip" onclick="skip()">Skip and Continue</div>
+
+  <div class="small-note">Your information is stored locally and never uploaded.</div>
+</div>
+
+<script>
+function launch() {
+  const first = document.getElementById("firstName").value.trim();
+  const last = document.getElementById("lastName").value.trim();
+  const url = document.getElementById("profileUrl").value.trim();
+
+  // Save values for globe_from_csv.html to read
+  localStorage.setItem("user_first_name", first);
+  localStorage.setItem("user_last_name", last);
+  localStorage.setItem("user_url", url);
+
+  window.location.href = "globe_from_csv.html";
+}
+
+function skip() {
+  // Clear values
+  localStorage.removeItem("user_first_name");
+  localStorage.removeItem("user_last_name");
+  localStorage.removeItem("user_url");
+
+  window.location.href = "globe_from_csv.html";
+}
+</script>
+
+</body>
+</html>

@@ -79,29 +79,76 @@
     let mode = "citations";
     let clickedOnce = false;
 
-    async function loadCSV() {
-      const response = await fetch("dummy_citations_with_coords.csv");
-      const text = await response.text();
-      const rows = text.trim().split("\n");
-      const headers = rows[0].split(",");
+    /*async function load_server_JSON() {
+    fetch() //pass in the url to t
+    https://render.com/docs/deploy-flask
+    example server myserver.com 
+    can have endpoint myserver.com/searchpapers
+      */
 
-      return rows.slice(1).map(row => {
-        const values = row.split(",");
-        let obj = {};
-        headers.forEach((h, i) => obj[h.trim()] = values[i]);
-        return obj;
-      });
+
+    // //CHATGPT EXPERIMENT
+    // const params = new URLSearchParams(window.location.search);
+    // const paperTitle = params.get('paperTitle');
+    // const authorFirst = params.get('authorFirstName');
+    // const authorLast = params.get('authorLastName');
+
+    // console.log('Params:', { paperTitle, authorFirst, authorLast });
+
+    // if (paperTitle) {
+    //   const flaskUrl = `http://localhost:5000/findPaperCitations?paperTitle=${encodeURIComponent(paperTitle)}&authorFirstName=${encodeURIComponent(authorFirst || '')}&authorLastName=${encodeURIComponent(authorLast || '')}`;
+    //   console.log('Fetching:', flaskUrl);
+    //   fetch(flaskUrl).then(r => r.json()).then(data => console.log('Response:', data));
+    // }
+    // //CHATGPT EXPERIMENT
+
+    // #warning url: local path to citing_authors JSON — same-origin only (serve from repo root).
+    async function loadCitingAuthorsJSON() {
+      const response = await fetch("server/experimental_data/citing_authors_out.json");
+      if (!response.ok) throw new Error("Failed to load citing authors JSON");
+      return response.json();
     }
+    async function fetchAffiliations(){
+      let apiRoot="https://flask-render-server-1hne.onrender.com"
+     // let apiRoot="" //when definiing variable first time says let or const
+      // if(window.location.href.includes("localhost")){
+      //   apiRoot="http://localhost:5000" //in dev mode succesfully had localhost app 
+      //   // recieve+send data to frontend, as seen in console on localhost in chrome
+      // }
+      // else{
+      //   apiRoot="https://flask-render-server-1hne.onrender.com"
+      // }
+      let firstName = localStorage.getItem("user_first_name");
+      let lastName = localStorage.getItem("user_last_name");
+      let paperTitle = localStorage.getItem("user_title"); //semicolons optional
+      const response = await fetch(`${apiRoot}/findPaperCitations?paperTitle=${paperTitle}&authorFirstName=${firstName}&authorLastName=${lastName}`); //will be json instead. Template string is f string in js
+      const data = await response.json()
+      console.log(data)
+    }
+    fetchAffiliations()
+    //#http://127.0.0.1:5000/findPaperCitations?paperTitle=Detecting Language Model Attacks with Perplexity&authorFirstName=Gabriel&authorLastName=Alon
 
-    loadCSV().then(data => {
-      const universities = data.map(d => ({
-        name: d["University name"],
-        lat: parseFloat(d.lat),
-        lng: parseFloat(d.lng),
-        info: `${d["paper title"]}\n${d.emails}`,
-        topic: d["Country"],
-        quote: `"${d["paper title"]}”`
-      }));
+    //reverse geocoding place name->coordinates
+    //openstreetmap nomentatim
+   
+    //load csv is async function that can multitask. .then tell it what to do when function is done
+    //.then isnt common anymore since 2015. use wait instead
+
+    loadCitingAuthorsJSON().then(authors => {
+      const universities = [];
+      for (const author of authors) {
+        if (!author.coordinates || author.coordinates.length === 0) continue;
+        for (const coord of author.coordinates) {
+          universities.push({
+            name: author.name,
+            lat: coord.lat,
+            lng: coord.lon,
+            info: `${author.name}\n${coord.affiliation || ""}`,
+            topic: coord.affiliation || "—",
+            quote: `"${coord.affiliation || ""}"`
+          });
+        }
+      }
 
       const globe = Globe()
         .globeImageUrl("https://unpkg.com/three-globe/example/img/earth-dark.jpg")

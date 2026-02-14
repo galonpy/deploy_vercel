@@ -92,7 +92,9 @@
 
   <input id="firstName" placeholder="First Name (optional)">
   <input id="lastName" placeholder="Last Name (optional)">
-  <input id="profileUrl" placeholder="Profile URL (optional)">
+  <input id="paperTitle" placeholder="Paper Title">
+  <input id="paperUrl" placeholder="Paper URL">
+
 
   <button onclick="launch()">Enter Globe</button>
 
@@ -105,20 +107,35 @@
 function launch() {
   const first = document.getElementById("firstName").value.trim();
   const last = document.getElementById("lastName").value.trim();
-  const url = document.getElementById("profileUrl").value.trim();
+  const title = document.getElementById("paperTitle").value.trim();
+  const url = document.getElementById("paperUrl").value.trim();
 
-  // Save values for globe_from_csv.html to read
+
+  // Save values for globe_from_csv.html to read. kept in users browser
+  //globe data file will read localstorage data and communicate with a http server
+  //to then run api calls to semanticscholar etc.
   localStorage.setItem("user_first_name", first);
   localStorage.setItem("user_last_name", last);
+  localStorage.setItem("user_title", title);
   localStorage.setItem("user_url", url);
-
   window.location.href = "globe_from_csv.html";
+
+  //http server would retrieve
+  //fetch 
+  //CHATGPT EXPERIMENT
+ // window.location.href = `globe_from_csv.html?paperTitle=${encodeURIComponent(title)}&authorFirstName=${encodeURIComponent(first)}&authorLastName=${encodeURIComponent(last)}`;
+ //CHATGPT EXPERIMENT
 }
 
 function skip() {
+/* local storage retains the users input even if they turn off their computer
+or close the browser. Exception if they use a private tab or clear browser data
+*/
+ 
   // Clear values
   localStorage.removeItem("user_first_name");
   localStorage.removeItem("user_last_name");
+  localStorage.removeItem("user_title");
   localStorage.removeItem("user_url");
 
   window.location.href = "globe_from_csv.html";

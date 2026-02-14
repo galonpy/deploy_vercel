@@ -1,0 +1,2698 @@
+[
+  {
+    "authorId": "11269472",
+    "name": "I. Masi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "120204102",
+    "name": "Fuhao Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1384251928",
+    "name": "Dongcheng Zhao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1384480816",
+    "name": "Pingchuan Ma",
+    "affiliations": [
+      "Hong Kong University of Science and Technology"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "Hong Kong University of Science and Technology",
+        "lat": 22.8916128,
+        "lon": 113.4790189
+      }
+    ]
+  },
+  {
+    "authorId": "1443432623",
+    "name": "Anselm Paulus",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "144768649",
+    "name": "P. Viswanath",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "152123953",
+    "name": "Vishnu Asutosh Dasu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "152593835",
+    "name": "Anshuman Chhabra",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1604963563",
+    "name": "Yupei Liu",
+    "affiliations": [
+      "Duke University"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "Duke University",
+        "lat": 36.0001557,
+        "lon": -78.9442297
+      }
+    ]
+  },
+  {
+    "authorId": "1684175",
+    "name": "B. Biggio",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1714383",
+    "name": "B. Sunar",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1723381",
+    "name": "C. Păsăreanu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1733096",
+    "name": "S. Kanhere",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1741116",
+    "name": "Eric Sommerlade",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1845877536",
+    "name": "Hanbin Hong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "1957122",
+    "name": "C. Tantithamthavorn",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2006371687",
+    "name": "Ensheng Shi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2044524205",
+    "name": "Runpeng Yu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2052468027",
+    "name": "Guobin Shen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2067666152",
+    "name": "Michael Fu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2072596898",
+    "name": "Kui Ren",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2082720929",
+    "name": "Edoardo Contente",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2101880321",
+    "name": "Muhammad Fachrie",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2108463824",
+    "name": "Yifei Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2111226672",
+    "name": "Daling Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2111857252",
+    "name": "Hoang Phan",
+    "affiliations": [
+      "New York University"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "New York University",
+        "lat": 40.7292053,
+        "lon": -73.9950148
+      }
+    ]
+  },
+  {
+    "authorId": "2113880473",
+    "name": "Anshul Nasery",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2118207559",
+    "name": "Zongjie Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2135971356",
+    "name": "Xiaocui Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2143993177",
+    "name": "Shuo Shao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2144253685",
+    "name": "Kemal Derya",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2144393712",
+    "name": "Xurui Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2145257973",
+    "name": "Kui Ren",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2146248003",
+    "name": "Zheng Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2150249269",
+    "name": "Md. Rafi Ur Rashid",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2150591846",
+    "name": "Xiangtao Meng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2151791244",
+    "name": "Alasdair Paren",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2154025930",
+    "name": "Kimaya Basu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2154559071",
+    "name": "Jindong Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2155020922",
+    "name": "Junfeng Sun",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2161242438",
+    "name": "Kamil.e Lukovsiut.e",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2167155751",
+    "name": "Birk Torpmann-Hagen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2170789988",
+    "name": "Zeqing He",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2174198712",
+    "name": "Shuya Feng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2180967223",
+    "name": "Giorgio Piras",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2187428500",
+    "name": "Najrin Sultana",
+    "affiliations": [
+      "The Pennsylvania State University",
+      "Bangladesh University of Engineering and Technology"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "The Pennsylvania State University",
+        "lat": 39.8905838,
+        "lon": -75.1712184
+      },
+      {
+        "affiliation": "Bangladesh University of Engineering and Technology",
+        "lat": 24.2897439,
+        "lon": 89.008877
+      }
+    ]
+  },
+  {
+    "authorId": "2200045681",
+    "name": "Phillp S. Yu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2201700459",
+    "name": "Yudai Yamamoto",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2203421953",
+    "name": "Rui Zhu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2210284792",
+    "name": "Zhiqian Wu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2214012805",
+    "name": "Eliron Rahimi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2214517287",
+    "name": "Andrew Adiletta",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2215437587",
+    "name": "Zhichen Zeng",
+    "affiliations": [
+      "University of Illinois Urbana-Champaign"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "University of Illinois Urbana-Champaign",
+        "lat": 40.0761545,
+        "lon": -88.2233134
+      }
+    ]
+  },
+  {
+    "authorId": "2219728040",
+    "name": "Xiao Lin",
+    "affiliations": [
+      "University of Illinois Urbana-Champaign"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "University of Illinois Urbana-Champaign",
+        "lat": 40.0761545,
+        "lon": -88.2233134
+      }
+    ]
+  },
+  {
+    "authorId": "2220082201",
+    "name": "Zhijiang Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2230013847",
+    "name": "Xinwei Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2230070994",
+    "name": "Yuan Xun",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2237992280",
+    "name": "Zhixuan Chu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2238364564",
+    "name": "Nirhoshan Sivaroopan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2238408535",
+    "name": "Xiangliang Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2240032434",
+    "name": "Ian R. Manchester",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2240413354",
+    "name": "Hang Su",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2240549822",
+    "name": "Prasant Mohapatra",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2243310500",
+    "name": "Raffaele Mura",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2245533308",
+    "name": "Chaozhuo Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2249530908",
+    "name": "Ravi Pandya",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2249764692",
+    "name": "Ming Wang",
+    "affiliations": [
+      "Northeastern University"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "Northeastern University",
+        "lat": 42.3351053,
+        "lon": -71.0892579
+      }
+    ]
+  },
+  {
+    "authorId": "2249848183",
+    "name": "Yanjie Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2253859864",
+    "name": "Daoyuan Wu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2254329702",
+    "name": "Jiadong Wu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2254800142",
+    "name": "Jiachi Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2256991985",
+    "name": "Kamalika Chaudhuri",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2256992327",
+    "name": "Chaowei Xiao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2257022649",
+    "name": "Shuai Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2257096300",
+    "name": "Xiaogeng Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2257208795",
+    "name": "Minhui Xue",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2257229410",
+    "name": "Bernhard Rumpe",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2257258307",
+    "name": "Avi Mendelson",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2257347697",
+    "name": "Philip H. S. Torr",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2257508100",
+    "name": "Jinyuan Jia",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2260340372",
+    "name": "Runpeng Geng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2260836022",
+    "name": "Lichao Sun",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2260844526",
+    "name": "Yuqi Jia",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2261083199",
+    "name": "Suman Jana",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2261366591",
+    "name": "Pan Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2261454773",
+    "name": "Jindong Gu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2261458415",
+    "name": "Rongzhe Wei",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2261670994",
+    "name": "Derui Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2261673354",
+    "name": "Kang Gu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2264288587",
+    "name": "Ivan Evtimov",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2264472447",
+    "name": "Yo-Sub Han",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2265578799",
+    "name": "J. F. Fisac",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2265582113",
+    "name": "Shrestha Datta",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2265751666",
+    "name": "Wen Jiang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2265754853",
+    "name": "Tianshuo Cong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2266091259",
+    "name": "Zhicong Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2266241965",
+    "name": "Tao Jiang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2266320830",
+    "name": "Wenjie Fu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2266396687",
+    "name": "Xuying Ning",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2266495731",
+    "name": "Xiaofeng Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2266726149",
+    "name": "Yi Zeng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2267046567",
+    "name": "Shingo Yamaguchi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2267556657",
+    "name": "Changliu Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2267825775",
+    "name": "Haotian Xu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2267902535",
+    "name": "Zibin Zheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2267916781",
+    "name": "Xinyang Deng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2268428510",
+    "name": "Xiuyuan Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2268807814",
+    "name": "Li Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2269512288",
+    "name": "Xunguang Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2271456640",
+    "name": "Xurui Song",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2273377619",
+    "name": "Thomas L. Chaffey",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2273824184",
+    "name": "Su-Hyeon Kim",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2274066089",
+    "name": "Wei Zhao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2274073804",
+    "name": "Zhe Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2274339086",
+    "name": "M. Riegler",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2275597561",
+    "name": "Kim-Kwang Raymond Choo",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2276535845",
+    "name": "Albert Y. Zomaya",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2277245763",
+    "name": "Rohitash Chandra",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2279219833",
+    "name": "Dongping Chen",
+    "affiliations": [
+      "Huazhong University of Science and Technology"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "Huazhong University of Science and Technology",
+        "lat": 30.5202172,
+        "lon": 114.4118463
+      }
+    ]
+  },
+  {
+    "authorId": "2279774134",
+    "name": "Yanlin Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2279825737",
+    "name": "Xinchao Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2280122517",
+    "name": "Junjie Su",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2281827168",
+    "name": "Wei Zou",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2282387150",
+    "name": "Jinyuan Jia",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2282534002",
+    "name": "Philip H. S. Torr",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2283307020",
+    "name": "Jamie Hayes",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2283490257",
+    "name": "Hao Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2286174723",
+    "name": "Olgica Milenkovic",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2286463352",
+    "name": "Jérôme François",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2287850110",
+    "name": "Zherui Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2288040582",
+    "name": "Zhibo Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2288171380",
+    "name": "Jie Wen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2288696989",
+    "name": "Alina Oprea",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2290021800",
+    "name": "Anudeex Shetty",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2290319973",
+    "name": "Huiyu Xu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2292634820",
+    "name": "Litian Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2292890623",
+    "name": "Shanqing Guo",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2293169847",
+    "name": "N. Gong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2293232142",
+    "name": "Zhengyuan Jiang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2293409460",
+    "name": "Yuepeng Hu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2293772438",
+    "name": "Yanting Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2295609648",
+    "name": "Wenqian Yu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2296315914",
+    "name": "Guoan Wan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2296948941",
+    "name": "Jiawei Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2297413750",
+    "name": "Yifeng Gao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2297437339",
+    "name": "Zhaoxia Yin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2297799891",
+    "name": "Liwen Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2298758184",
+    "name": "Brandon Amos",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2299507774",
+    "name": "Duy P. Nguyen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2301569234",
+    "name": "Weifei Jin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2302428444",
+    "name": "Shuyuan Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2302697590",
+    "name": "Wangliu Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2302800539",
+    "name": "Kui Ren",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2302818891",
+    "name": "Jie Hao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2303844444",
+    "name": "Hyungjoon Koo",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2303914618",
+    "name": "Xiao Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2304137483",
+    "name": "Xilin Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2304513119",
+    "name": "Junfeng Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2304745709",
+    "name": "Sanjay Kariyappa",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2305603272",
+    "name": "Yuchong Xie",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2305615710",
+    "name": "Juergen Rahmel",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2305694096",
+    "name": "Yuchi Ma",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2305813566",
+    "name": "Peizhi Niu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2306784255",
+    "name": "Hanna Foerster",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2306951370",
+    "name": "Jingyu Tang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2307564608",
+    "name": "Bingda Tang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2307902003",
+    "name": "Shenao Yan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2308102420",
+    "name": "Ilia Kulikov",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2308280052",
+    "name": "Jan Reimer",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2309320008",
+    "name": "Mingwei Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2309493012",
+    "name": "Linsey Pang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2309788418",
+    "name": "Tianyue Jiang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2310232766",
+    "name": "Davide Gabrielli",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2310637539",
+    "name": "Di Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2311590482",
+    "name": "Qi Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2312672628",
+    "name": "Wenhui Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2313047395",
+    "name": "Xi Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2315116895",
+    "name": "Yarin Gal",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2315337626",
+    "name": "Weiliang Zhao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2315934247",
+    "name": "Alkin Kaz",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2316452677",
+    "name": "Tianyi Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2316634242",
+    "name": "Kaizhu Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2316948275",
+    "name": "Qingsong Wen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2317843335",
+    "name": "Shahriar Kabir Nahin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2319175383",
+    "name": "Tianxin Wei",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2320308322",
+    "name": "Rodney Beard",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2320722890",
+    "name": "Zhuqing Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2320723646",
+    "name": "Zhihao Dou",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2321486249",
+    "name": "Jun Luo",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2321486932",
+    "name": "Huadi Zheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2321867888",
+    "name": "Jielun Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2321895643",
+    "name": "Zhixin Xie",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2323531245",
+    "name": "Chong Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2323938152",
+    "name": "Miao Yu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2324019084",
+    "name": "Pål Halvorsen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2325728736",
+    "name": "E. Chien",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2327679016",
+    "name": "Zejian Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2327913401",
+    "name": "Yadong Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2328082196",
+    "name": "Haibo Tong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2328107098",
+    "name": "Xiang Zheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2328230333",
+    "name": "Yen-Shan Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2329224760",
+    "name": "Cheng-Lin Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2329314358",
+    "name": "Sian-Yao Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2329555732",
+    "name": "Daniel Ben-Levi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2330191650",
+    "name": "MD Sadik Hossain Shanto",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2330596187",
+    "name": "Lei Sha",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2332367823",
+    "name": "Xing-guan Ma",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2332526054",
+    "name": "Dong Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2333047224",
+    "name": "Qiuyu Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2334824279",
+    "name": "Yifan Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2335448801",
+    "name": "Adel Bibi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2339222620",
+    "name": "Jiaqi Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2339354378",
+    "name": "Zhiqiang Gao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2340360290",
+    "name": "Haixu Tang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2340398219",
+    "name": "Hui Xue",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2342414600",
+    "name": "Andrea Bajcsy",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2342584015",
+    "name": "Jin Song Dong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2342699073",
+    "name": "Moayad Aloqaily",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2342988473",
+    "name": "Jiaheng Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2343237287",
+    "name": "Jiexi Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2345124560",
+    "name": "Zhenhong Zhou",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2345318942",
+    "name": "Yifan Ding",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2345696397",
+    "name": "Rom Himelstein",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2345696551",
+    "name": "Amit Levi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2345868781",
+    "name": "Wenyu Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347039050",
+    "name": "Baishakhi Ray",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347204734",
+    "name": "Arman Zharmagambetov",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347348468",
+    "name": "Yixin He",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347538401",
+    "name": "Sewoong Oh",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347582083",
+    "name": "Rui Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347695427",
+    "name": "Simin Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347861326",
+    "name": "Wei Cai",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347893857",
+    "name": "Hyundong Jin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2347923365",
+    "name": "Shi Feng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2350488447",
+    "name": "Yue Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2350505492",
+    "name": "Yuzhong Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2350541241",
+    "name": "Gaotang Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2351590075",
+    "name": "Yao Wan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2353071424",
+    "name": "Niccolò Gentile",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2353127851",
+    "name": "Radu State",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2354177137",
+    "name": "Qingsong Wen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2354194908",
+    "name": "Minghong Fang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2354626848",
+    "name": "Lujun Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2354944335",
+    "name": "Ran Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2355247056",
+    "name": "Jie Shi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2355426365",
+    "name": "Zhichao Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2357973652",
+    "name": "Kedong Xiu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2358975828",
+    "name": "Xinzhe Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2359204202",
+    "name": "Hanghang Tong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2359410167",
+    "name": "Tianhang Zheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2360699280",
+    "name": "Bin Xiao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2361490650",
+    "name": "Rui Abreu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2361492307",
+    "name": "Rui Melo",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2362335696",
+    "name": "Taozhao Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2362615821",
+    "name": "Xinfeng Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2362620538",
+    "name": "Liang Lin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2363546657",
+    "name": "Yejin Lee",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2364617467",
+    "name": "Victor Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2365046321",
+    "name": "Cheng Hong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2365101945",
+    "name": "Ali Arastehfard",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2365104067",
+    "name": "Qinjian Zhao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2367198236",
+    "name": "Nima Naderloui",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2371085418",
+    "name": "Ruihan Hu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2371265003",
+    "name": "Zimo Ji",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2371307478",
+    "name": "Jian Zhao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2372187440",
+    "name": "Rui Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2372238734",
+    "name": "Yufei Guo",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2372240452",
+    "name": "Hao Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2372249096",
+    "name": "Minseok Kim",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2372338348",
+    "name": "Wenliang Shan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2372910573",
+    "name": "N. Gong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2373560378",
+    "name": "Yu He",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2374249881",
+    "name": "Yinzhi Zhao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2374911264",
+    "name": "Yutao Wu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2374915357",
+    "name": "Zhihao Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2375386078",
+    "name": "Yueyang Quan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2375824847",
+    "name": "Tianle Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2376046852",
+    "name": "Zhan Qin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2376082758",
+    "name": "Yuchen Yuan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2376141649",
+    "name": "Ying Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2376157433",
+    "name": "Jiale Ding",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2376390164",
+    "name": "Shang Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2376458118",
+    "name": "Yiming Cao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2377915943",
+    "name": "Yue Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2377922744",
+    "name": "Yuxin Cao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2378207699",
+    "name": "Yuanchao Shu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2378221005",
+    "name": "Peng Cheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2378857670",
+    "name": "Tailun Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2379666422",
+    "name": "Dongdong She",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2379722476",
+    "name": "Zhixiang Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2379876880",
+    "name": "Zesen Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2381141633",
+    "name": "Yifan Xia",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2381286145",
+    "name": "Chi Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2381301010",
+    "name": "Guorui Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2381711368",
+    "name": "Qingsong Peng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2382838743",
+    "name": "Yu Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2382920951",
+    "name": "Qi Lei",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2382921165",
+    "name": "Yu Cheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2382924868",
+    "name": "Zheng Nie",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2382930159",
+    "name": "Yitong Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2382938959",
+    "name": "Ilia Shumailov",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2382993582",
+    "name": "Osama Ahmed",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383104720",
+    "name": "Mengyuan Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383231608",
+    "name": "Jialin Yu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383242077",
+    "name": "Huilin Zhou",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383304161",
+    "name": "Aditya Pramar",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383304259",
+    "name": "John Hawkins",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383307620",
+    "name": "Simone Sestito",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383315905",
+    "name": "Junyao Gao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383317647",
+    "name": "Huandong Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383387831",
+    "name": "Yun-Nung Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383976027",
+    "name": "Jonathan Sneh",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2383977762",
+    "name": "Thorsten Holz",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384062650",
+    "name": "Tengchao Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384067931",
+    "name": "Wenjing Hu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384071479",
+    "name": "Lijun Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384085953",
+    "name": "Yi Zhan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384329580",
+    "name": "Zhou Yu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384397454",
+    "name": "Qianshan Wei",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384686125",
+    "name": "Zhiqiang Lin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384696769",
+    "name": "Kun Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384702543",
+    "name": "Haiquan Lu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384768665",
+    "name": "Joshua Safyan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384780610",
+    "name": "Xiaoyun Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2384783138",
+    "name": "Qiuyi Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2385103757",
+    "name": "Yaochen Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2385417122",
+    "name": "Savi Kolari",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2385423262",
+    "name": "Amin Karbasi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2385448580",
+    "name": "Allison Yu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2385786272",
+    "name": "Madison Bland",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2385807509",
+    "name": "Xinjie Shen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386061054",
+    "name": "Yinghui Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386094629",
+    "name": "Ruomei Yan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386429543",
+    "name": "Xiao Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386499623",
+    "name": "Xiaojun Jia",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386556187",
+    "name": "Biying Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386590778",
+    "name": "Zhuo Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386612117",
+    "name": "Jingyu Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386769851",
+    "name": "Heqing Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386783756",
+    "name": "Yuan Hong",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2386950180",
+    "name": "Zhan Qin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2387212676",
+    "name": "Michael Maslowski",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2387214376",
+    "name": "Isaac Wu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2387383580",
+    "name": "Jiawen Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2387385218",
+    "name": "Mu Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2387387149",
+    "name": "Yulong Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2387788701",
+    "name": "Chao Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2388824213",
+    "name": "Anjun Gao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2389348755",
+    "name": "Xiaohua Hu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2389355583",
+    "name": "Jikai Sun",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2389903621",
+    "name": "Jinfeng Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2390754374",
+    "name": "Belal Abuhaija",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2390802809",
+    "name": "Xuelong Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2391053018",
+    "name": "Hankook Lee",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2391114526",
+    "name": "Ke Xu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2391762992",
+    "name": "Kaisong Song",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2391883807",
+    "name": "Zhenfei Yin",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2391939410",
+    "name": "Ting-Wei Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2392873584",
+    "name": "Nathan Foucher",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2392923360",
+    "name": "Minhao Cheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2393077616",
+    "name": "Xincheng Yan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2393107000",
+    "name": "Tian Tian",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2393161963",
+    "name": "Yudong Gao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2394071566",
+    "name": "Qianli Zhou",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2394090925",
+    "name": "Junbo Zhang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2394119610",
+    "name": "Jinghui Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2394305675",
+    "name": "R'emi Munos",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2395673075",
+    "name": "Chong Xiang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2395684255",
+    "name": "Tony Tu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2395816847",
+    "name": "Pin-Yu Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2395833575",
+    "name": "Yuxiang He",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2395854322",
+    "name": "Zirui Cheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2395896068",
+    "name": "Jun Leng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2396718812",
+    "name": "Pin-Yu Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2397073853",
+    "name": "Fara Daud Ibra",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2397290214",
+    "name": "Yanshu Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2397636932",
+    "name": "Finn Kampe",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2397638353",
+    "name": "Haolun Zheng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2397670345",
+    "name": "Ruiqi Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2397696456",
+    "name": "Yan Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2397756500",
+    "name": "Yuefeng Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2398002621",
+    "name": "Ruihan Wu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2398644615",
+    "name": "Kathryn Adiletta",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2399978053",
+    "name": "Huaming Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2401828247",
+    "name": "Jo Plested",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2401828992",
+    "name": "Manu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2401829411",
+    "name": "Tim Lynar",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2401923108",
+    "name": "Jack Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2402898131",
+    "name": "Mitch Bryson",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2402898504",
+    "name": "B. ShyamKarthickV",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2402903132",
+    "name": "Shyam Karthick",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2403140258",
+    "name": "Philip Li",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2403149182",
+    "name": "Xinyu Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2403462252",
+    "name": "Yi Guo",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2403996982",
+    "name": "Ergute Bao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2404008851",
+    "name": "Hongyan Chang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2404019979",
+    "name": "Xinjian Luo",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2404255005",
+    "name": "Ting Yu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2404463179",
+    "name": "Yiming He",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2404629017",
+    "name": "G. E. Suh",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2404719818",
+    "name": "Yu Liu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2404972546",
+    "name": "Yanting Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2405017107",
+    "name": "Zhuting Fang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2406993596",
+    "name": "Ethan Rathbum",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2407661415",
+    "name": "Xuelin Wei",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2408343052",
+    "name": "Quanfeng Huang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2408460058",
+    "name": "Zhixuan Chu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2408470758",
+    "name": "Muhao Chen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2408532556",
+    "name": "Elad Hirshel",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2408684520",
+    "name": "Peirou Liang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2408733886",
+    "name": "Yong Liao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2408846329",
+    "name": "Xinyan Wang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2408926636",
+    "name": "Aditya Joshi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2409063620",
+    "name": "Licheng Pan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2409446536",
+    "name": "Haozhe Feng",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2409489771",
+    "name": "Yunsheng Lu",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2409490787",
+    "name": "Meng Yang",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2409827374",
+    "name": "Hanyu Pei",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "2409867445",
+    "name": "Huawei Fan",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "3153007",
+    "name": "Kanchana Thilakarathna",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "34508581",
+    "name": "Ziyan Shi",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "3490923",
+    "name": "Milad Nasr",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "35127175",
+    "name": "Sunando Sengupta",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "40373515",
+    "name": "David Madras",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "40844378",
+    "name": "Matthew Jagielski",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "46642485",
+    "name": "Lukas Netz",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "46906102",
+    "name": "Chaim Baskin",
+    "affiliations": [
+      "Ben-Gurion University of the Negev"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "Ben-Gurion University of the Negev",
+        "lat": 31.2631254,
+        "lon": 34.8022385
+      }
+    ]
+  },
+  {
+    "authorId": "47595711",
+    "name": "Dag Johansen",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "49036220",
+    "name": "P. Mehrotra",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "49372630",
+    "name": "Feifei Zhao",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "49430332",
+    "name": "Jinjun Peng",
+    "affiliations": [
+      "Columbia University"
+    ],
+    "coordinates": [
+      {
+        "affiliation": "Columbia University",
+        "lat": 40.8077508,
+        "lon": -73.9624901
+      }
+    ]
+  },
+  {
+    "authorId": "6924788",
+    "name": "Shagufta Mehnaz",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "77543631",
+    "name": "Maura Pintor",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "81386254",
+    "name": "Harsh Chaudhari",
+    "affiliations": [],
+    "coordinates": []
+  },
+  {
+    "authorId": "8795989",
+    "name": "Lama Sleem",
+    "affiliations": [],
+    "coordinates": []
+  }
+]

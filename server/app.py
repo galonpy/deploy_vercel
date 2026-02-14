@@ -25,6 +25,35 @@ def s2_headers() -> Dict[str, str]:
         headers["x-api-key"] = S2_API_KEY
     return headers
 
+def s2_request(method: str, url: str, **kwargs) -> requests.Response:
+    """
+    Semantic Scholar request wrapper with retry/backoff for rate limits.
+    Retries on 429 and 5xx responses.
+    """
+    max_attempts = 5
+    base_sleep_secs = 1.5
+    last_response: requests.Response = None
+
+    for attempt in range(max_attempts):
+        resp = requests.request(method, url, **kwargs)
+        last_response = resp
+        if resp.status_code < 400:
+            return resp
+
+        retryable = resp.status_code == 429 or 500 <= resp.status_code < 600
+        if not retryable or attempt == max_attempts - 1:
+            return resp
+
+        retry_after = resp.headers.get("Retry-After")
+        if retry_after and retry_after.isdigit():
+            sleep_secs = max(1.0, float(retry_after))
+        else:
+            sleep_secs = base_sleep_secs * (2 ** attempt)
+        print(f"[S2 retry] status={resp.status_code} attempt={attempt + 1}/{max_attempts} sleeping={sleep_secs:.1f}s")
+        time.sleep(sleep_secs)
+
+    return last_response
+
 def norm(s: str) -> str:
     return re.sub(r"\s+", " ", (s or "")).strip().lower()
 
@@ -71,6 +100,69 @@ def extract_author_ids_from_citations_payload(payload: Dict[str, Any]) -> Set[st
                 ids.add(str(aid))
     return ids
 
+def extract_author_paper_titles_from_citations_payload(payload: Dict[str, Any]) -> Dict[str, List[str]]:
+    """Map each citing authorId to the list of citing paper titles they appear on."""
+    author_to_titles: Dict[str, Set[str]] = {}
+    for item in payload.get("data", []) or []:
+        citing = item.get("citingPaper") or item.get("paper") or item
+        if not isinstance(citing, dict):
+            continue
+        title = (citing.get("title") or "").strip()
+        if not title:
+            continue
+        authors = citing.get("authors") or []
+        for a in authors:
+            aid = a.get("authorId")
+            if not aid:
+                continue
+            aid_s = str(aid)
+            if aid_s not in author_to_titles:
+                author_to_titles[aid_s] = set()
+            author_to_titles[aid_s].add(title)
+
+    return {aid: sorted(list(titles)) for aid, titles in author_to_titles.items()}
+
+def pick_citing_paper_url(citing: Dict[str, Any]) -> str:
+    # Prefer Semantic Scholar paper URL, then arXiv abs URL, then OA PDF URL.
+    direct_url = (citing.get("url") or "").strip()
+    if direct_url:
+        return direct_url
+
+    external_ids = citing.get("externalIds") or {}
+    if isinstance(external_ids, dict):
+        arxiv_id = (external_ids.get("ArXiv") or "").strip()
+        if arxiv_id:
+            return f"https://arxiv.org/abs/{arxiv_id}"
+
+    open_access_pdf = citing.get("openAccessPdf") or {}
+    if isinstance(open_access_pdf, dict):
+        pdf_url = (open_access_pdf.get("url") or "").strip()
+        if pdf_url:
+            return pdf_url
+
+    return ""
+
+def extract_author_paper_urls_from_citations_payload(payload: Dict[str, Any]) -> Dict[str, List[str]]:
+    author_to_urls: Dict[str, Set[str]] = {}
+    for item in payload.get("data", []) or []:
+        citing = item.get("citingPaper") or item.get("paper") or item
+        if not isinstance(citing, dict):
+            continue
+        paper_url = pick_citing_paper_url(citing)
+        if not paper_url:
+            continue
+        authors = citing.get("authors") or []
+        for a in authors:
+            aid = a.get("authorId")
+            if not aid:
+                continue
+            aid_s = str(aid)
+            if aid_s not in author_to_urls:
+                author_to_urls[aid_s] = set()
+            author_to_urls[aid_s].add(paper_url)
+
+    return {aid: sorted(list(urls)) for aid, urls in author_to_urls.items()}
+
 
 # ---- route ----
 @app.get("/findPaperCitations")
@@ -93,7 +185,7 @@ def find_paper_citations():
             "fields": "paperId,title,authors"
         }
         time.sleep(1)
-        r = requests.get(match_url, params=match_params, headers=s2_headers(), timeout=DEFAULT_TIMEOUT_SECS)
+        r = s2_request("GET", match_url, params=match_params, headers=s2_headers(), timeout=DEFAULT_TIMEOUT_SECS)
         print(f"[S2 match] {r.status_code} {r.url} -> {r.text[:1000]}")
         #data looks like:"paperId": "b8b8d5655df1c6a71bbb713387863e34cc055332", 
         # #"title": "Detecting Language Model Attacks with Perplexity",
@@ -113,20 +205,22 @@ def find_paper_citations():
         # 2) Fetch citations (GET, not POST) and collect authorIds
         citations_url = f"{S2_BASE}/paper/{paper_id}/citations"
         citations_params = {
-            "fields": "citingPaper.authors,citingPaper.title", #current experiment
+            "fields": "citingPaper.authors,citingPaper.title,citingPaper.url,citingPaper.externalIds,citingPaper.openAccessPdf", #current experiment
             "limit": 80 #api limit reached here
         }
         #[{"citingPaper": {"paperId": "c5633cd7829d812ca1e2d316f07d048d726be023",
         # # "title": "TrojanPraise: Jailbreak LLMs via Benign Fine-Tuning", 
         # "authors": [{"authorId": "2321895643", "name": "Zhixin Xie"}
         time.sleep(1)
-        rc = requests.get(citations_url, params=citations_params, headers=s2_headers(), timeout=DEFAULT_TIMEOUT_SECS)
+        rc = s2_request("GET", citations_url, params=citations_params, headers=s2_headers(), timeout=DEFAULT_TIMEOUT_SECS)
         print(f"[S2 citations] {rc.status_code} {rc.url} -> {rc.text[:500]}")
         print("--------")
         rc.raise_for_status()
         citations_json = rc.json()
 
         author_ids = sorted(list(extract_author_ids_from_citations_payload(citations_json)))
+        author_to_paper_titles = extract_author_paper_titles_from_citations_payload(citations_json)
+        author_to_paper_urls = extract_author_paper_urls_from_citations_payload(citations_json)
         if not author_ids:
             return jsonify({
                 "matchedPaper": {"paperId": paper_id, "title": chosen.get("title")},
@@ -139,7 +233,8 @@ def find_paper_citations():
         author_batch_params = {"fields": "name,affiliations"}
         body = {"ids": author_ids}
         time.sleep(1)
-        ra = requests.post(
+        ra = s2_request(
+            "POST",
             author_batch_url,
             params=author_batch_params,
             json=body,
@@ -162,9 +257,16 @@ def find_paper_citations():
                     coordinates = coordinates_api.get_coordinates(a.get("affiliations"))
                 else:
                     coordinates = []
+                author_id = str(a.get("authorId")) if a.get("authorId") is not None else ""
+                paper_titles = author_to_paper_titles.get(author_id, [])
+                paper_urls = author_to_paper_urls.get(author_id, [])
                 citing_authors_out.append({
                     "authorId": a.get("authorId"),
                     "name": a.get("name"),
+                    "paper_name": paper_titles[0] if paper_titles else "",
+                    "paper_names": paper_titles,
+                    "paper_url": paper_urls[0] if paper_urls else "",
+                    "paper_urls": paper_urls,
                     "affiliations": a.get("affiliations") or [],
                     "coordinates": coordinates
                     #need to append titles list by looking for citations with same author name then add it here

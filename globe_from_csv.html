@@ -136,6 +136,7 @@
 
     loadCitingAuthorsJSON().then(authors => {
       const universities = [];
+      let hoveredLabel = null;
       for (const author of authors) {
         if (!author.coordinates || author.coordinates.length === 0) continue;
         for (const coord of author.coordinates) {
@@ -143,9 +144,12 @@
             name: author.name,
             lat: coord.lat,
             lng: coord.lon,
-            info: `${author.name}\n${coord.affiliation || ""}`,
+            info: `${coord.affiliation || ""}`,
             topic: coord.affiliation || "—",
-            quote: `"${coord.affiliation || ""}"`
+            quote: `"${coord.affiliation || ""}"`,
+            paperName: author.paper_name || "",
+            paperNames: author.paper_names || [],
+            paperUrl: author.paper_url || (author.paper_urls && author.paper_urls[0]) || ""
           });
         }
       }
@@ -164,6 +168,7 @@
         .labelLat(d => d.lat)
         .labelLng(d => d.lng)
         .labelText(d => d.topic)
+        .labelColor(d => (d === hoveredLabel ? "#6cb6ff" : "rgba(255,255,255,0.9)"))
         .labelSize(1.2)
         .labelDotRadius(0.4)
         (document.getElementById("globeViz"));
@@ -183,17 +188,26 @@
 
       function showTooltip(d) {
         if (!d) {
+          hoveredLabel = null;
+          globe.labelsData(universities);
           tooltip.style.opacity = 0;
           if (!clickedOnce) globe.controls().autoRotate = true;
           return;
         }
+        hoveredLabel = d;
+        globe.labelsData(universities);
         globe.controls().autoRotate = false;
 
+        const paperTitle = d.paperName || "Unknown paper";
+        const topicText = d.topic || "—";
+        const affiliationText = d.info || "—";
+
         if (mode === "topics") {
-          tooltip.innerHTML = `<b>${d.name}</b>\nTopic: ${d.topic}`;
+          tooltip.innerHTML =
+            `<b>${paperTitle}</b>\n${d.name}\nTopic: ${topicText}`;
         } else {
           tooltip.innerHTML =
-            `<b>${d.name}</b>\n${d.info}\n<span class="quote">${d.quote}</span>`;
+            `<b>${paperTitle}</b>\n${d.name}\n${affiliationText}`;
         }
 
         tooltip.style.opacity = 1;
@@ -201,10 +215,21 @@
 
       globe.onPointHover(showTooltip);
       globe.onLabelHover(showTooltip);
+      globe.onPointClick(d => {
+        clickedOnce = true;
+        globe.controls().autoRotate = false;
+        if (d && d.paperUrl) {
+          window.open(d.paperUrl, "_blank", "noopener,noreferrer");
+        }
+      });
 
       globe.onLabelClick(d => {
         clickedOnce = true;
         globe.controls().autoRotate = false;
+        if (d && d.paperUrl) {
+          window.open(d.paperUrl, "_blank", "noopener,noreferrer");
+          return;
+        }
         globe.pointOfView({ lat: d.lat, lng: d.lng, altitude: 1.4 }, 1000);
       });
 

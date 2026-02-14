@@ -62,7 +62,7 @@
 </head>
 <body>
   <div id="header">
-    <h1>Welcome Professor X</h1>
+    <h1>Welcome to Circulate Science's Citation Globe</h1>
     <div id="buttons">
       <button id="btnNew">New Citations</button>
       <button id="btnAll" class="active">All Citations</button>
@@ -163,10 +163,13 @@
         .labelsData(universities)
         .labelLat(d => d.lat)
         .labelLng(d => d.lng)
-        .labelText(d => d.name)
+        .labelText(d => d.topic)
         .labelSize(1.2)
         .labelDotRadius(0.4)
         (document.getElementById("globeViz"));
+
+      // Start over North America, zoomed in (lower altitude = closer)
+      globe.pointOfView({ lat: 45, lng: -100, altitude: 1.15 });
 
       globe.controls().autoRotate = true;
       globe.controls().autoRotateSpeed = 0.6;
